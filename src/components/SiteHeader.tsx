@@ -9,7 +9,7 @@ import { useTrack } from '@/hooks/use-track'
 import { Sparkle, Swap, GithubLogo } from '@phosphor-icons/react'
 import { cn } from '@/lib/utils'
 
-const REPO_URL = 'https://github.com/microsoft/learn-ai-native-dev'
+const REPO_URL = 'https://github.com/karansingh2427/learn-ai-native-dev'
 
 export function SiteHeader() {
   const { selectedTrack, hasSelectedTrack, clearSelectedTrack } = useTrack()

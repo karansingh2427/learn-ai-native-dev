@@ -62,7 +62,7 @@ export function HomePage() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--accent-color)] opacity-60" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[var(--accent-color)]" />
               </span>
-              <span className="text-muted-foreground">An open tutorial · Microsoft</span>
+              <span className="text-muted-foreground">A fork of Microsoft’s open tutorial · for Cursor &amp; Claude Code</span>
             </div>
           </div>
 

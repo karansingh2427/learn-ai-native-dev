@@ -258,7 +258,7 @@ export function ContributeShapePage() {
   }
 
   const def = SHAPES[shape]
-  const issueUrl = `https://github.com/microsoft/learn-ai-native-dev/issues/new?template=${def.issueTemplate}`
+  const issueUrl = `https://github.com/karansingh2427/learn-ai-native-dev/issues/new?template=${def.issueTemplate}`
 
   const handleCopy = async () => {
     await navigator.clipboard.writeText(def.prompt)
@@ -362,7 +362,7 @@ export function ContributeShapePage() {
           </Button>
           <Button variant="ghost" asChild className="gap-2">
             <a
-              href="https://github.com/microsoft/learn-ai-native-dev/blob/main/.github/CONTRIBUTING.md"
+              href="https://github.com/karansingh2427/learn-ai-native-dev/blob/main/.github/CONTRIBUTING.md"
               target="_blank"
               rel="noopener noreferrer"
             >
