@@ -47,13 +47,13 @@ The **Foundation** path (Parts 0–8) is retargeted. The Agentic and Terminal pa
       <h3>🎓 &nbsp;I'm here to <em>learn</em></h3>
       <sub>no install · no signup · free · open in any browser</sub>
       <br/><br/>
-      <a href="https://microsoft.github.io/learn-ai-native-dev/">
+      <a href="https://karansingh2427.github.io/learn-ai-native-dev/">
         <img alt="Tutorial preview — click to open the live site" src="docs/assets/learner-preview.svg" width="460">
       </a>
       <br/><br/>
-      <a href="https://microsoft.github.io/learn-ai-native-dev/"><img src="https://img.shields.io/badge/▶︎_Open_the_tutorial-0a0a0a?style=for-the-badge&logoColor=white" alt="Open the tutorial"/></a>
+      <a href="https://karansingh2427.github.io/learn-ai-native-dev/"><img src="https://img.shields.io/badge/▶︎_Open_the_tutorial-0a0a0a?style=for-the-badge&logoColor=white" alt="Open the tutorial"/></a>
       <br/><br/>
-      <a href="https://microsoft.github.io/learn-ai-native-dev/"><kbd>microsoft.github.io/learn-ai-native-dev</kbd></a>
+      <a href="https://karansingh2427.github.io/learn-ai-native-dev/"><kbd>karansingh2427.github.io/learn-ai-native-dev</kbd></a>
     </td>
     <td align="center" width="50%" valign="top">
       <h3>✍️ &nbsp;I'm here to <em>contribute</em></h3>
