@@ -7,6 +7,7 @@ import { cn } from '@/lib/utils'
 
 const REPO_URL = 'https://github.com/karansingh2427/learn-ai-native-dev'
 const AUTHOR_URL = 'https://github.com/vahidrostami'
+const CURATOR_URL = 'https://everybuild.ai'
 
 /**
  * Global site footer. Stays subtle: thin top border, muted text, single line on
@@ -32,8 +33,8 @@ export function SiteFooter() {
           isTerminalPage ? 'text-[#6a9e7a] font-mono' : 'text-muted-foreground',
         )}
       >
-        <p className="inline-flex items-center gap-1.5">
-          <span>Created by</span>
+        <p className="inline-flex flex-wrap items-center justify-center gap-1.5">
+          <span>Originally created by</span>
           <a
             href={AUTHOR_URL}
             target="_blank"
@@ -47,6 +48,21 @@ export function SiteFooter() {
           >
             <GithubLogo size={12} weight="fill" />
             Vahid Rostami
+          </a>
+          <span aria-hidden="true">·</span>
+          <span>Curated by</span>
+          <a
+            href={CURATOR_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(
+              'font-medium transition-colors',
+              isTerminalPage
+                ? 'text-[#b8d4be] hover:text-[#39e875]'
+                : 'text-foreground/80 hover:text-foreground',
+            )}
+          >
+            Karandeep Singh (Everybuild)
           </a>
         </p>
         <p className="inline-flex items-center gap-3">
